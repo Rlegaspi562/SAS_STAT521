@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-12-18T06:25:00Z",
+  "_captured_run_id": "r_34a8e3881f034645a439f3d1ad99d5a5",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: The data set WORK.LAB4_SCOREDATA0 has 5 observations and 4 variables.",
+    "NOTE: There were 5 observations read from the data set WORK.LAB4_SCOREDATA0.",
+    "NOTE: The data set WORK.LAB4_SCOREDATA1 has 5 observations and 4 variables.",
+    "NOTE: There were 5 observations read from the data set WORK.LAB4_SCOREDATA1."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "The array QTR has the same name as a function. Parenthesized references to QTR are array references, not function references, for the rest of the DATA step."
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+                                        Listing of Salary increase with DO loops                                       1
+                                                                                   06:21 Friday, December 18, 2026
+
+                                                Increase_
+                                         Obs       rate          Salary    Year
+
+                                          1        0.03      $61,800.00      1
+                                          2        0.03      $63,654.00      2
+                                          3        0.03      $65,563.62      3
+                                          4        0.03      $67,530.53      4
+                                          5        0.03      $69,556.44      5
+
+
+                         Listing of Salary Increase With at Least $100,000 Using DO UNTIL Loops                        2
+                                                                                   06:21 Friday, December 18, 2026
+
+                                                Obs       salary    year
+
+                                                 1     102145.98     18
+
+
+                         Listing of Salary Increase With at Least $100,000 Using DO WHILE Loops                        3
+                                                                                   06:21 Friday, December 18, 2026
+
+                                                Obs       salary    year
+
+                                                 1     102145.98     18
+
+
+                    Listing of College Fund Savings From Birth to 18 Years Old using DO UNTIL Loops                    4
+                                                                                   06:21 Friday, December 18, 2026
+
+                                                interest_
+                                         Obs       rate         savings    year
+
+                                          1        0.07       $8,560.00      2
+                                          2        0.07      $17,719.20      4
+                                          3        0.07      $27,519.54      6
+                                          4        0.07      $38,005.91      8
+                                          5        0.07      $49,226.33     10
+                                          6        0.07      $61,232.17     12
+                                          7        0.07      $74,078.42     14
+                                          8        0.07      $87,823.91     16
+                                          9        0.07      $102531.58     18
+
+
+                    Listing of College Fund Savings From Birth to 18 Years Old using DO WHILE Loops                    5
+                                                                                   06:21 Friday, December 18, 2026
+
+                                                interest_
+                                         Obs       rate         savings    year
+
+                                          1        0.07       $8,560.00      2
+                                          2        0.07      $17,719.20      4
+                                          3        0.07      $27,519.54      6
+                                          4        0.07      $38,005.91      8
+                                          5        0.07      $49,226.33     10
+                                          6        0.07      $61,232.17     12
+                                          7        0.07      $74,078.42     14
+                                          8        0.07      $87,823.91     16
+                                          9        0.07      $102531.58     18
+

@@ -1,0 +1,85 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Lab 1 (#1 to #3): the three INPUT styles, reading from in-stream data in place of the raw .txt files */
+5
+6          data Lab1_level;
+7          	infile datalines dlm='&' dsd;  /* Notice the consectutive usage of delimitter "&" being used*/
+8          	input ID Name $ Gender $ Level $ Age;
+9          datalines;
+14         ;
+15         run;
+
+NOTE: The data set WORK.LAB1_LEVEL has 4 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16         proc print data= Lab1_level;
+17         run;
+
+NOTE: There were 4 observations read from the data set WORK.LAB1_LEVEL.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18
+19         data Lab1_Patients;
+20         	infile datalines;
+21         	input 	ID 			1-4           /* Notice the arbitrary order when displaying selected fields */
+22         			Age 		8-9
+23         			Gender $ 	6
+24         			Pulse		19-21
+25         			Weight 		15-17
+26         			Height		11-13;
+27         datalines;
+31         ;
+32         run;
+
+NOTE: The data set WORK.LAB1_PATIENTS has 3 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33         proc print data= Lab1_Patients;
+34         run;
+
+NOTE: There were 3 observations read from the data set WORK.LAB1_PATIENTS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+35
+36         data Lab1_Date;
+37         	infile datalines;
+38         	input
+39         	@1  Patient_id 2.
+40         	@23 Age 	   2.
+41         	@3  Start_date mmddyy10.
+42         	@13 End_date   mmddyy10.;
+43         datalines;
+46         ;
+47         run;
+
+NOTE: The data set WORK.LAB1_DATE has 2 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+48         proc print data= Lab1_Date;
+49         format Start_date date9.
+50         	   End_date   date9.;
+51         run;
+
+NOTE: There were 2 observations read from the data set WORK.LAB1_DATE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

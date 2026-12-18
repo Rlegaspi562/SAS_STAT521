@@ -1,0 +1,81 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Lab 2, Question 2: poverty rates by state. Small in-stream table stands in for Lab2_Poverty.xlsx */
+5          data Lab2_poverty;
+6          	input state $ 1-14 year_2015 year_2016 year_2017;
+7          datalines;
+13         ;
+14         run;
+
+NOTE: The data set WORK.LAB2_POVERTY has 5 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+15
+16         DATA new_lab2_poverty;
+17         set Lab2_poverty;
+18         	Unit = 'Percentage';
+19
+20         	Average_poverty_rate = MEAN(year_2017, year_2016, year_2015);
+21         	Maximum_poverty_rate = MAX(year_2017, year_2016, year_2015);
+22         	Poverty_rate_changes_2015to2016	= year_2016 - year_2015;
+23         	Poverty_rate_changes_2016to2017 = year_2017 - year_2016;
+24
+25         	if Average_poverty_rate < 10 then do;
+26         	level =  'Below 10%';
+27         	END;
+28
+29         	Else if Average_poverty_rate < 15 then do;
+30         	level =  'Moderate';
+31         	END;
+32
+33         	Else if Average_poverty_rate < 20 then do;
+34         	level =  'High';
+35         	END;
+36
+37         	Else if Average_poverty_rate >= 20 then do;
+38         	level =  'Very High';
+39         	END;
+40
+41         	Else DO;
+42         	level =  'NA';
+43         	END;
+44
+45
+46         	If Poverty_rate_changes_2015to2016 AND Poverty_rate_changes_2016to2017 <0 then
+47         	note ='Improve consecutively';
+48
+49
+50         	ELSE If Poverty_rate_changes_2015to2016 AND Poverty_rate_changes_2016to2017 >0 then
+51         	note = 'Worsen consecutively';
+52
+53
+54         	ELSE If Poverty_rate_changes_2015to2016 AND Poverty_rate_changes_2016to2017 =0 then
+55         	note = 'Unchanged';
+56
+57         	Else
+58         	note = 'Fluctuate';
+59
+60         run;
+
+NOTE: There were 5 observations read from the data set WORK.LAB2_POVERTY.
+NOTE: The data set WORK.NEW_LAB2_POVERTY has 5 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+61
+62         proc print DATA = new_lab2_poverty;
+63         run;
+
+NOTE: There were 5 observations read from the data set WORK.NEW_LAB2_POVERTY.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,50 @@
+                                                   The Jenner System               06:21 Friday, December 18, 2026     1
+
+                                                  The MEANS Procedure
+
+                     Variable    N            Mean         Std Dev         Minimum         Maximum
+                     -----------------------------------------------------------------------------
+                     score1      4      79.5000000       4.2031734      75.0000000      85.0000000
+                     score2      3      84.6666667       5.5075705      79.0000000      90.0000000
+                     score3      4      81.2500000       5.3774219      75.0000000      88.0000000
+                     -----------------------------------------------------------------------------
+
+
+                                                   The Jenner System               06:21 Friday, December 18, 2026     2
+
+                                                                    score_    score_    score_
+                         Obs    id    score1    score2    score3     diff1     diff2     diff3
+
+                          1      1      80         .        75        0.5        .       -4.1
+                          2      2       .        85        82         .        3.1       2.9
+                          3      3      78        79         .       -1.5      -2.9        .
+                          4      4      85        90        88        5.5       8.1       8.9
+                          5      5      75         .        80       -4.5        .        0.9
+
+
+                                                   The Jenner System               06:21 Friday, December 18, 2026     3
+
+                                      Obs    Type     Qtr1    Qtr2    Qtr3    Qtr4
+
+                                       1     Sedan     360     415     411     417
+                                       2     SUV       600     695     683     680
+                                       3     Truck     545     610     596     600
+
+
+                                                   The Jenner System               06:21 Friday, December 18, 2026     4
+
+                                              Obs    Type     Qtr    Sales
+
+                                                1    Sedan     1      360
+                                                2    Sedan     2      415
+                                                3    Sedan     3      411
+                                                4    Sedan     4      417
+                                                5    SUV       1      600
+                                                6    SUV       2      695
+                                                7    SUV       3      683
+                                                8    SUV       4      680
+                                                9    Truck     1      545
+                                               10    Truck     2      610
+                                               11    Truck     3      596
+                                               12    Truck     4      600
+

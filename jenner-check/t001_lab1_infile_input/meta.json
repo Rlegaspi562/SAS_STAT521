@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_lab1_infile_input",
+  "source_file": "STAT521 Lab 1 SAS Program Rumil Legaspi.sas",
+  "source_blob_sha": "f734e4a808f25e0010e43ec0696bda185d74e7dc",
+  "source_commit": "a19d03ba24ae276337087b7e234296bd1f14b80c",
+  "notes": "Lab 1 delimiter, column and @-pointer input; raw .txt files replaced by in-stream datalines"
+}

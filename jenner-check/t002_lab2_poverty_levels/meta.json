@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_lab2_poverty_levels",
+  "source_file": "STAT521 Lab 2 Code Rumil Legaspi.sas",
+  "source_blob_sha": "8d7606172a64c1e0832f91c1b86450da535a13d5",
+  "source_commit": "a19d03ba24ae276337087b7e234296bd1f14b80c",
+  "notes": "Lab 2 Q2 poverty level/note logic; xlsx import replaced by in-stream sample rows"
+}
