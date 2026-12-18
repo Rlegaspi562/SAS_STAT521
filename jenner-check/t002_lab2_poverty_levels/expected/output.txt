@@ -1,0 +1,40 @@
+                                                   The Jenner System               06:21 Friday, December 18, 2026     1
+
+                                                                          P      P
+                                                                          o      o
+                                                                          v      v
+                                                                          e      e
+                                                                          r      r
+                                                                          t      t
+                                                                          y      y
+                                                                          _      _
+                                                                          r      r
+                                                                          a      a
+                                                                          t      t
+                                                             A     M      e      e
+                                                             v     a      _      _
+                                                             e     x      c      c
+                                                             r     i      h      h
+                                                             a     m      a      a
+                                                             g     u      n      n
+                                                             e     m      g      g
+                                                             _     _      e      e
+                                                             p     p      s      s
+                                                             o     o      _      _
+                                                             v     v      2      2
+                       y      y      y                       e     e      0      0
+                       e      e      e                       r     r      1      1
+                       a      a      a                       t     t      5      6
+                       r      r      r                       y     y      t      t
+           s           _      _      _                       _     _      o      o        l
+           t           2      2      2        U              r     r      2      2        e                 n
+ O         a           0      0      0        n              a     a      0      0        v                 o
+ b         t           1      1      1        i              t     t      1      1        e                 t
+ s         e           5      6      7        t              e     e      6      7        l                 e
+
+ 1   Mississippi     21.9   20.8   19.8   Percentage   20.8333   21.9   -1.1   -1.0   Very High   Improve consecutively
+ 2   New Hampshire    7.3    7.3    7.3   Percentage    7.3000    7.3    0.0    0.0   Below 10%   Fluctuate
+ 3   Texas           15.9   15.6   14.7   Percentage   15.4000   15.9   -0.3   -0.9   High        Improve consecutively
+ 4   Ohio            14.8   14.9   14.0   Percentage   14.5667   14.9    0.1   -0.9   Moderate    Improve consecutively
+ 5   Utah            10.2    9.7   10.3   Percentage   10.0667   10.3   -0.5    0.6   Moderate    Worsen consecutively
+

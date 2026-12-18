@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_lab4_arrays",
+  "source_file": "STAT521 Lab 4 Code.sas",
+  "source_blob_sha": "ba4ea0dd67f0deebc8168af807431b8e9a3bb0b6",
+  "source_commit": "a19d03ba24ae276337087b7e234296bd1f14b80c",
+  "notes": "Lab 4 one/two-dimensional arrays and table rotation; xlsx imports replaced by in-stream sample rows; PROC MEANS"
+}

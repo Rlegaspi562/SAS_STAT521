@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-18T06:25:00Z",
+  "_captured_run_id": "r_0d3469771e754f0b96fade12b353469b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.LAB2_VEHICLES has 3 observations and 13 variables.",
+    "NOTE: There were 3 observations read from the data set WORK.LAB2_VEHICLES.",
+    "NOTE: The data set WORK.NEWLAB2SASDATASET has 3 observations and 23 variables.",
+    "NOTE: There were 3 observations read from the data set WORK.NEWLAB2SASDATASET."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,47 @@
+                                                   The Jenner System               06:21 Friday, December 18, 2026     1
+
+                                                                                                M      M
+                                                                                                a      i
+                                                                                                x      n
+                                                                                                _      _      P     P
+                                                                                                p      p      r     r
+                                                                                                r      r      e     e
+                                                                                                e      e      d     d
+                                                                                                d      d      2     2
+                                                                                                _      _      0     0
+                                                                                                t      t      1     1
+                                                                                                o      o      9     9
+                                                                                                t      t      m     m
+                                                                                                a      a      a     i
+                                                                                                l      l      x     n
+                                                                                                _      _      _     _
+                                                                                                s      s      c     c
+                                                                                                a      a      o     o
+                                                                               T                l      l      m     m
+                                                                               o                e      e      p     p
+                                                                           A   t   M   M        s      s      a     a
+                                                                           v   a   a   i        _      _      r     r
+                                                                           e   l   x   n        i      i      e     e
+                                                                           _   _   _   _        n      n      d     d
+                                                                           s   s   s   s   R    _      _      _     _
+    T                                                        U             a   a   a   a   a    2      2      2     2
+O   y    J   F   M   A   M   J   J   A   S   O   N   D       n             l   l   l   l   n    0      0      0     0
+b   p    a   e   a   p   a   u   u   u   e   c   o   e       i             e   e   e   e   g    1      1      1     1
+s   e    n   b   r   r   y   n   l   g   p   t   v   c       t             s   s   s   s   e    9      9      8     8
+
+1 Sedan 120 110 130 125 140 150 145 138 128 122 135 160 In Thousands 133.583 1603 160 110 50 1763.3 1635.06 160.3 32.06
+2 SUV   200 190 210 220 235 240 238 230 215 205 225 250 In Thousands 221.500 2658 250 190 60 2923.8 2711.16 265.8 53.16
+3 Truck 180 175 190 195 205 210 208 200 188 182 198 220 In Thousands 195.917 2351 220 175 45 2586.1 2398.02 235.1 47.02
+
+
+                                                   The Jenner System               06:21 Friday, December 18, 2026     2
+
+                                                                                    Weighted_
+       Obs    Student    Midterm1    Midterm2    Final    Attendance    Homework       Ave       grade    status
+
+        1        A          95          92         96         100          98          95.6        A       pass
+        2        B          85          80         82          90          88          83.6        B       pass
+        3        C          72          70         75          80          78          74.2        C       pass
+        4        D          65          60         62          70          66          63.4        D       pass
+        5        E          50          45         40          60          55          46.5        F       fail
+

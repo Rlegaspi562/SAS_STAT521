@@ -1,0 +1,116 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Lab 2, Questions 1 and 3: monthly vehicle sales and course grades. In-stream tables stand in for the .xlsx imports */
+5          data lab2_vehicles;
+6          	input Type $ Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec;
+7          datalines;
+11         ;
+12         run;
+
+NOTE: The data set WORK.LAB2_VEHICLES has 3 observations and 13 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+13
+14         DATA newlab2SASdataset;
+15         set  lab2_vehicles;
+16         	 Unit = 'In Thousands';
+17         	Ave_sales = MEAN(Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec);
+18             Total_sales = SUM(Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec);
+19         	Max_sales = MAX(Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec);
+20         	Min_sales = MIN(Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec);
+21         	Range = Sum(Max_sales, - Min_sales);
+22         	Max_pred_total_sales_in_2019 = (1.1 * total_sales);
+23         	Min_pred_total_sales_in_2019 = (1.02 * total_sales);
+24         	Pred2019max_compared_2018 = Sum(Max_pred_total_sales_in_2019, - total_sales);
+25         	Pred2019min_compared_2018 = Sum(Min_pred_total_sales_in_2019, - total_sales);
+26         run;
+
+NOTE: There were 3 observations read from the data set WORK.LAB2_VEHICLES.
+NOTE: The data set WORK.NEWLAB2SASDATASET has 3 observations and 23 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+27
+28         proc print DATA = newlab2SASdataset;
+29         run;
+
+NOTE: There were 3 observations read from the data set WORK.NEWLAB2SASDATASET.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+30
+31         data Lab2_Course;
+32         	input Student $ Midterm1 Midterm2 Final Attendance Homework;
+33         datalines;
+39         ;
+40         run;
+
+NOTE: The data set WORK.LAB2_COURSE has 5 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+41
+42         DATA New_Lab2_course;
+43         SET Lab2_Course;
+44         Weighted_Ave = ((0.2 * Midterm1) + (0.2 * Midterm2) + (0.4 * Final) + (0.1 * Attendance) + (0.1 * Homework)) /1;
+45
+46
+47          IF Weighted_Ave >= 90 THEN DO;
+48         	grade = 'A';
+49         	status = 'pass';
+50         	end; /*in this case, 'end is needed notice 'do'*/
+51
+52         	Else if Weighted_Ave >= 80 then do;
+53         	grade = 'B';
+54         	status = 'pass';
+55         	END;
+56
+57         	Else if Weighted_Ave >= 70 then do;
+58         	grade = 'C';
+59         	status = 'pass';
+60         	END;
+61
+62         	Else if Weighted_Ave >= 60 then do;
+63         	grade = 'D';
+64         	status = 'pass';
+65         	END;
+66
+67         	Else if Weighted_Ave < 60 then do;
+68         	grade = 'F';
+69         	status = 'fail';
+70         	END;
+71
+72         	Else DO;
+73         	grade = ' ';
+74         	status = ' ';
+75         	end;
+76         	run;
+
+NOTE: There were 5 observations read from the data set WORK.LAB2_COURSE.
+NOTE: The data set WORK.NEW_LAB2_COURSE has 5 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+77
+78         proc print DATA = New_Lab2_course;
+79         run;
+
+NOTE: There were 5 observations read from the data set WORK.NEW_LAB2_COURSE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
